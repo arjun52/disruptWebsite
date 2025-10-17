@@ -46,3 +46,103 @@ html {
     transform: rotate(360deg);
   }
 }
+
+/* Timeline styles for TechQuant.js */
+.techquant-bg {
+    background: #000 !important;
+}
+
+.timeline-outer {
+    position: relative;
+    width: 100%;
+    padding: 2rem 0;
+    background: transparent;
+}
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #222;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+.timeline-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+.timeline-row.left.tech,
+.timeline-row.right.tech {
+    flex-direction: row;
+}
+.timeline-row.left.quant,
+.timeline-row.right.quant {
+    flex-direction: row-reverse;
+}
+.timeline-content {
+    background: #111;
+    border: 1.5px solid #3b82f6; /* blue for tech, will override for quant */
+    border-radius: 8px;
+    padding: 1rem 2rem;
+    min-width: 220px;
+    max-width: 350px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.28);
+    margin: 0 1rem;
+    color: #e0eaff;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    transition: transform 0.2s cubic-bezier(0.4,0,0.2,1), box-shadow 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+.timeline-content:hover {
+    transform: scale(1.06);
+    box-shadow: 0 4px 24px rgba(59, 130, 246, 0.18), 0 2px 8px rgba(0,0,0,0.28);
+    z-index: 10;
+}
+.timeline-row.quant .timeline-content {
+    border-color: #22c55e; /* green for quant */
+    color: #d1ffe0;
+}
+.timeline-content h3 {
+    color: #fff;
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+.timeline-date {
+    font-size: 0.95rem;
+    color: #3b82f6; /* blue for tech */
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: block;
+    letter-spacing: 0.5px;
+}
+.timeline-row.quant .timeline-date {
+    color: #22c55e; /* green for quant */
+}
+.timeline-dot {
+    width: 18px;
+    height: 18px;
+    background: #3b82f6; /* blue for tech */
+    border-radius: 50%;
+    border: 3px solid #111;
+    z-index: 2;
+}
+.timeline-row.quant .timeline-dot {
+    background: #22c55e; /* green for quant */
+    border-color: #111;
+}
+
+/* Optional: Make headings more readable */
+.techquant-bg h2 {
+    color: #fff;
+    letter-spacing: 1px;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-shadow: 0 2px 8px #000a;
+}

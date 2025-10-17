@@ -4,6 +4,7 @@ import About from "./Components/About";
 import Ventures from "./Components/Ventures";
 import Consulting from "./Components/Consulting";
 import PastVentures from "./Components/PastVentures";
+import TechQuant from "./Components/TechQuant"; 
 import Events from "./Components/Events";
 import Newsroom from "./Components/Newsroom";
 import * as React from "react";
@@ -22,6 +23,7 @@ function App() {
           <Route path="/finnovate" element={<Ventures />} />
           <Route path="/PastVentures" element={<PastVentures />} />
           <Route path="/events" element={<Events />} />
+          <Route path="/techquant" element={<TechQuant />} /> 
           <Route path="/newsroom" element={<Newsroom />} />
         </Routes>
       </BrowserRouter>

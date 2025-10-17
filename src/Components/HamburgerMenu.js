@@ -79,6 +79,12 @@ export default function HamburgerMenuOpen({
                     label="Consulting"
                     onClick={handleClickHamburgerMenu}
                 />
+                <NavItem
+                    to="/techquant"
+                    label="Tech and Quant"
+                    onClick={handleClickHamburgerMenu}
+                />
+
                 <NavItem to="/events" label="Events" onClick={handleClickHamburgerMenu} />
                 <NavItem
                     to="/newsroom"
